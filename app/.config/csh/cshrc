@@ -1,0 +1,5 @@
+# ~/.cshrc (ZDOTDIR-style ~/.config/csh/cshrc) — Cosmos csh package.
+# Upstream prompt default: "%".
+set prompt = "%"
+set history = 1000
+set savehist = (1000)
