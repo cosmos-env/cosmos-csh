@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.shell.csh",
+  "name": "C Shell (csh)",
+  "version": "1.0.0",
+  "kind": "shell",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "csh"
+  ]
+}

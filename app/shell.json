@@ -1,0 +1,11 @@
+{
+  "shell": "csh",
+  "prompt": "%",
+  "description": "C Shell for Cosmos: C-like syntax.",
+  "features": [
+    "c-style-syntax",
+    "variables"
+  ],
+  "upstream_prompt": "%",
+  "upstream_source": "BSD csh: prompt default '%'"
+}
